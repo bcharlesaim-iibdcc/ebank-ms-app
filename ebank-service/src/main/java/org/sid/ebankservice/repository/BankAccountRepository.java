@@ -1,0 +1,12 @@
+package org.sid.ebankservice.repository;
+
+import org.sid.ebankservice.entities.BankAccount;
+import org.sid.ebankservice.model.Customer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface BankAccountRepository extends JpaRepository<BankAccount, String> {
+
+    List<BankAccount> findByCustomerId(Long id);
+}
